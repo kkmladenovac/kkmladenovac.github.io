@@ -64,6 +64,26 @@
   },
   {
    "pos": 7,
+   "team": "KK Čubura 2",
+   "p": 3,
+   "w": 0,
+   "l": 3,
+   "pf": 65,
+   "pa": 227,
+   "pts": 3
+  },
+  {
+   "pos": 8,
+   "team": "KK Cerak",
+   "p": 1,
+   "w": 1,
+   "l": 0,
+   "pf": 70,
+   "pa": 18,
+   "pts": 2
+  },
+  {
+   "pos": 9,
    "team": "KK Beovuk 72 - 2",
    "p": 1,
    "w": 1,
@@ -73,7 +93,7 @@
    "pts": 2
   },
   {
-   "pos": 8,
+   "pos": 10,
    "team": "KK Mondo Basket 3",
    "p": 2,
    "w": 0,
@@ -83,17 +103,7 @@
    "pts": 2
   },
   {
-   "pos": 9,
-   "team": "KK Čubura 2",
-   "p": 2,
-   "w": 0,
-   "l": 2,
-   "pf": 47,
-   "pa": 157,
-   "pts": 2
-  },
-  {
-   "pos": 10,
+   "pos": 11,
    "team": "KK As Basket 3",
    "p": 1,
    "w": 0,
@@ -101,16 +111,6 @@
    "pf": 40,
    "pa": 88,
    "pts": 1
-  },
-  {
-   "pos": 11,
-   "team": "KK Cerak",
-   "p": 0,
-   "w": 0,
-   "l": 0,
-   "pf": 0,
-   "pa": 0,
-   "pts": 0
   }
  ],
  "rounds": [
