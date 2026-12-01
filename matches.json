@@ -1,9 +1,19 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-12-01",
  "group": "Pioniri, Beogradska liga U14, grupa 1",
  "standings": [
   {
    "pos": 1,
+   "team": "Košarkaška Akademija Rebrača",
+   "p": 3,
+   "w": 3,
+   "l": 0,
+   "pf": 272,
+   "pa": 120,
+   "pts": 6
+  },
+  {
+   "pos": 2,
    "team": "KK Torlak OKK Beograd 2",
    "p": 3,
    "w": 2,
@@ -13,7 +23,7 @@
    "pts": 5
   },
   {
-   "pos": 2,
+   "pos": 3,
    "team": "KK Pobednik 011",
    "p": 2,
    "w": 2,
@@ -23,7 +33,7 @@
    "pts": 4
   },
   {
-   "pos": 3,
+   "pos": 4,
    "team": "KK Sfera",
    "p": 3,
    "w": 1,
@@ -33,27 +43,7 @@
    "pts": 4
   },
   {
-   "pos": 4,
-   "team": "Košarkaška Akademija Rebrača",
-   "p": 2,
-   "w": 2,
-   "l": 0,
-   "pf": 179,
-   "pa": 84,
-   "pts": 4
-  },
-  {
    "pos": 5,
-   "team": "KK Barajevo",
-   "p": 2,
-   "w": 1,
-   "l": 1,
-   "pf": 96,
-   "pa": 135,
-   "pts": 3
-  },
-  {
-   "pos": 6,
    "team": "KK Mladenovac",
    "p": 2,
    "w": 1,
@@ -63,7 +53,27 @@
    "pts": 3
   },
   {
+   "pos": 6,
+   "team": "KK Barajevo",
+   "p": 2,
+   "w": 1,
+   "l": 1,
+   "pf": 96,
+   "pa": 135,
+   "pts": 3
+  },
+  {
    "pos": 7,
+   "team": "KK Mondo Basket 3",
+   "p": 3,
+   "w": 0,
+   "l": 3,
+   "pf": 124,
+   "pa": 228,
+   "pts": 3
+  },
+  {
+   "pos": 8,
    "team": "KK Čubura 2",
    "p": 3,
    "w": 0,
@@ -73,7 +83,7 @@
    "pts": 3
   },
   {
-   "pos": 8,
+   "pos": 9,
    "team": "KK Cerak",
    "p": 1,
    "w": 1,
@@ -83,23 +93,13 @@
    "pts": 2
   },
   {
-   "pos": 9,
+   "pos": 10,
    "team": "KK Beovuk 72 - 2",
    "p": 1,
    "w": 1,
    "l": 0,
    "pf": 48,
    "pa": 25,
-   "pts": 2
-  },
-  {
-   "pos": 10,
-   "team": "KK Mondo Basket 3",
-   "p": 2,
-   "w": 0,
-   "l": 2,
-   "pf": 88,
-   "pa": 135,
    "pts": 2
   },
   {
