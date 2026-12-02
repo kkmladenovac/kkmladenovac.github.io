@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "group": "Pioniri, Beogradska liga U14, grupa 1",
  "standings": [
   {
@@ -14,6 +14,26 @@
   },
   {
    "pos": 2,
+   "team": "KK Mladenovac",
+   "p": 3,
+   "w": 2,
+   "l": 1,
+   "pf": 160,
+   "pa": 145,
+   "pts": 5
+  },
+  {
+   "pos": 3,
+   "team": "KK Pobednik 011",
+   "p": 3,
+   "w": 2,
+   "l": 1,
+   "pf": 212,
+   "pa": 126,
+   "pts": 5
+  },
+  {
+   "pos": 4,
    "team": "KK Torlak OKK Beograd 2",
    "p": 3,
    "w": 2,
@@ -23,17 +43,7 @@
    "pts": 5
   },
   {
-   "pos": 3,
-   "team": "KK Pobednik 011",
-   "p": 2,
-   "w": 2,
-   "l": 0,
-   "pf": 158,
-   "pa": 66,
-   "pts": 4
-  },
-  {
-   "pos": 4,
+   "pos": 5,
    "team": "KK Sfera",
    "p": 3,
    "w": 1,
@@ -41,16 +51,6 @@
    "pf": 155,
    "pa": 178,
    "pts": 4
-  },
-  {
-   "pos": 5,
-   "team": "KK Mladenovac",
-   "p": 2,
-   "w": 1,
-   "l": 1,
-   "pf": 100,
-   "pa": 91,
-   "pts": 3
   },
   {
    "pos": 6,
