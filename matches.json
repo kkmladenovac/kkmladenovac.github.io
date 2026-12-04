@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "group": "Pioniri, Beogradska liga U14, grupa 1",
  "standings": [
   {
@@ -24,6 +24,16 @@
   },
   {
    "pos": 3,
+   "team": "KK Barajevo",
+   "p": 3,
+   "w": 2,
+   "l": 1,
+   "pf": 166,
+   "pa": 197,
+   "pts": 5
+  },
+  {
+   "pos": 4,
    "team": "KK Pobednik 011",
    "p": 3,
    "w": 2,
@@ -33,7 +43,7 @@
    "pts": 5
   },
   {
-   "pos": 4,
+   "pos": 5,
    "team": "KK Torlak OKK Beograd 2",
    "p": 3,
    "w": 2,
@@ -43,7 +53,7 @@
    "pts": 5
   },
   {
-   "pos": 5,
+   "pos": 6,
    "team": "KK Beovuk 72 - 2",
    "p": 2,
    "w": 2,
@@ -53,7 +63,7 @@
    "pts": 4
   },
   {
-   "pos": 6,
+   "pos": 7,
    "team": "KK Sfera",
    "p": 3,
    "w": 1,
@@ -63,7 +73,7 @@
    "pts": 4
   },
   {
-   "pos": 7,
+   "pos": 8,
    "team": "KK Cerak",
    "p": 2,
    "w": 1,
@@ -73,23 +83,13 @@
    "pts": 3
   },
   {
-   "pos": 8,
+   "pos": 9,
    "team": "KK Čubura 2",
    "p": 3,
    "w": 0,
    "l": 3,
    "pf": 65,
    "pa": 227,
-   "pts": 3
-  },
-  {
-   "pos": 9,
-   "team": "KK Barajevo",
-   "p": 2,
-   "w": 1,
-   "l": 1,
-   "pf": 96,
-   "pa": 135,
    "pts": 3
   },
   {
@@ -105,12 +105,12 @@
   {
    "pos": 11,
    "team": "KK As Basket 3",
-   "p": 1,
+   "p": 2,
    "w": 0,
-   "l": 1,
-   "pf": 40,
-   "pa": 88,
-   "pts": 1
+   "l": 2,
+   "pf": 102,
+   "pa": 158,
+   "pts": 2
   }
  ],
  "rounds": [
