@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "group": "Pioniri, Beogradska liga U14, grupa 1",
  "standings": [
   {
    "pos": 1,
    "team": "Košarkaška Akademija Rebrača",
-   "p": 3,
-   "w": 3,
+   "p": 4,
+   "w": 4,
    "l": 0,
-   "pf": 272,
-   "pa": 120,
-   "pts": 6
+   "pf": 363,
+   "pa": 156,
+   "pts": 8
   },
   {
    "pos": 2,
-   "team": "KK Mladenovac",
-   "p": 3,
+   "team": "KK Pobednik 011",
+   "p": 4,
    "w": 2,
-   "l": 1,
-   "pf": 160,
-   "pa": 145,
-   "pts": 5
+   "l": 2,
+   "pf": 248,
+   "pa": 217,
+   "pts": 6
   },
   {
    "pos": 3,
@@ -34,12 +34,12 @@
   },
   {
    "pos": 4,
-   "team": "KK Pobednik 011",
+   "team": "KK Mladenovac",
    "p": 3,
    "w": 2,
    "l": 1,
-   "pf": 212,
-   "pa": 126,
+   "pf": 160,
+   "pa": 145,
    "pts": 5
   },
   {
