@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "group": "Pioniri, Beogradska liga U14, grupa 1",
  "standings": [
   {
@@ -14,6 +14,16 @@
   },
   {
    "pos": 2,
+   "team": "KK Cerak",
+   "p": 4,
+   "w": 3,
+   "l": 1,
+   "pf": 224,
+   "pa": 136,
+   "pts": 7
+  },
+  {
+   "pos": 3,
    "team": "KK Torlak OKK Beograd 2",
    "p": 4,
    "w": 3,
@@ -23,24 +33,14 @@
    "pts": 7
   },
   {
-   "pos": 3,
-   "team": "KK Mladenovac",
-   "p": 4,
-   "w": 2,
-   "l": 2,
-   "pf": 203,
-   "pa": 191,
-   "pts": 6
-  },
-  {
    "pos": 4,
-   "team": "KK Pobednik 011",
-   "p": 4,
+   "team": "KK Mladenovac",
+   "p": 5,
    "w": 2,
-   "l": 2,
-   "pf": 248,
-   "pa": 217,
-   "pts": 6
+   "l": 3,
+   "pf": 241,
+   "pa": 249,
+   "pts": 7
   },
   {
    "pos": 5,
@@ -54,32 +54,32 @@
   },
   {
    "pos": 6,
-   "team": "KK Cerak",
-   "p": 3,
+   "team": "KK Pobednik 011",
+   "p": 4,
    "w": 2,
-   "l": 1,
-   "pf": 166,
-   "pa": 98,
-   "pts": 5
+   "l": 2,
+   "pf": 248,
+   "pa": 217,
+   "pts": 6
   },
   {
    "pos": 7,
-   "team": "KK Sfera",
-   "p": 4,
-   "w": 1,
-   "l": 3,
-   "pf": 194,
-   "pa": 240,
-   "pts": 5
-  },
-  {
-   "pos": 8,
    "team": "KK Barajevo",
    "p": 3,
    "w": 2,
    "l": 1,
    "pf": 166,
    "pa": 197,
+   "pts": 5
+  },
+  {
+   "pos": 8,
+   "team": "KK Sfera",
+   "p": 4,
+   "w": 1,
+   "l": 3,
+   "pf": 194,
+   "pa": 240,
    "pts": 5
   },
   {
