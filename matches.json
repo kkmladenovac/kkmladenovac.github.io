@@ -1,35 +1,35 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "group": "Pioniri, Beogradska liga U14, grupa 1",
  "standings": [
   {
    "pos": 1,
    "team": "Košarkaška Akademija Rebrača",
-   "p": 4,
-   "w": 4,
+   "p": 5,
+   "w": 5,
    "l": 0,
-   "pf": 363,
-   "pa": 156,
-   "pts": 8
+   "pf": 453,
+   "pa": 213,
+   "pts": 10
   },
   {
    "pos": 2,
+   "team": "KK Torlak OKK Beograd 2",
+   "p": 5,
+   "w": 3,
+   "l": 2,
+   "pf": 256,
+   "pa": 238,
+   "pts": 8
+  },
+  {
+   "pos": 3,
    "team": "KK Cerak",
    "p": 4,
    "w": 3,
    "l": 1,
    "pf": 224,
    "pa": 136,
-   "pts": 7
-  },
-  {
-   "pos": 3,
-   "team": "KK Torlak OKK Beograd 2",
-   "p": 4,
-   "w": 3,
-   "l": 1,
-   "pf": 199,
-   "pa": 148,
    "pts": 7
   },
   {
