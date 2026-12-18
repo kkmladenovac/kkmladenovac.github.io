@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-18",
  "group": "Pioniri, Beogradska liga U14, grupa 1",
  "standings": [
   {
@@ -34,6 +34,16 @@
   },
   {
    "pos": 4,
+   "team": "KK Barajevo",
+   "p": 4,
+   "w": 3,
+   "l": 1,
+   "pf": 239,
+   "pa": 239,
+   "pts": 7
+  },
+  {
+   "pos": 5,
    "team": "KK Mladenovac",
    "p": 5,
    "w": 2,
@@ -43,7 +53,7 @@
    "pts": 7
   },
   {
-   "pos": 5,
+   "pos": 6,
    "team": "KK Beovuk 72 - 2",
    "p": 3,
    "w": 3,
@@ -53,7 +63,7 @@
    "pts": 6
   },
   {
-   "pos": 6,
+   "pos": 7,
    "team": "KK Pobednik 011",
    "p": 4,
    "w": 2,
@@ -61,16 +71,6 @@
    "pf": 248,
    "pa": 217,
    "pts": 6
-  },
-  {
-   "pos": 7,
-   "team": "KK Barajevo",
-   "p": 3,
-   "w": 2,
-   "l": 1,
-   "pf": 166,
-   "pa": 197,
-   "pts": 5
   },
   {
    "pos": 8,
@@ -84,22 +84,22 @@
   },
   {
    "pos": 9,
+   "team": "KK Mondo Basket 3",
+   "p": 5,
+   "w": 0,
+   "l": 5,
+   "pf": 201,
+   "pa": 365,
+   "pts": 5
+  },
+  {
+   "pos": 10,
    "team": "KK As Basket 3",
    "p": 3,
    "w": 1,
    "l": 2,
    "pf": 166,
    "pa": 193,
-   "pts": 4
-  },
-  {
-   "pos": 10,
-   "team": "KK Mondo Basket 3",
-   "p": 4,
-   "w": 0,
-   "l": 4,
-   "pf": 159,
-   "pa": 292,
    "pts": 4
   },
   {
