@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-23",
  "group": "Pioniri, Beogradska liga U14, grupa 1",
  "standings": [
   {
@@ -34,16 +34,6 @@
   },
   {
    "pos": 4,
-   "team": "KK Beovuk 72 - 2",
-   "p": 4,
-   "w": 4,
-   "l": 0,
-   "pf": 253,
-   "pa": 114,
-   "pts": 8
-  },
-  {
-   "pos": 5,
    "team": "KK Mladenovac",
    "p": 6,
    "w": 2,
@@ -53,34 +43,44 @@
    "pts": 8
   },
   {
+   "pos": 5,
+   "team": "KK Pobednik 011",
+   "p": 5,
+   "w": 3,
+   "l": 2,
+   "pf": 313,
+   "pa": 270,
+   "pts": 8
+  },
+  {
    "pos": 6,
    "team": "KK Barajevo",
-   "p": 4,
+   "p": 5,
    "w": 3,
-   "l": 1,
-   "pf": 239,
-   "pa": 239,
-   "pts": 7
+   "l": 2,
+   "pf": 292,
+   "pa": 304,
+   "pts": 8
   },
   {
    "pos": 7,
-   "team": "KK Pobednik 011",
+   "team": "KK Beovuk 72 - 2",
    "p": 4,
-   "w": 2,
-   "l": 2,
-   "pf": 248,
-   "pa": 217,
-   "pts": 6
+   "w": 4,
+   "l": 0,
+   "pf": 253,
+   "pa": 114,
+   "pts": 8
   },
   {
    "pos": 8,
    "team": "KK Sfera",
-   "p": 4,
-   "w": 1,
+   "p": 5,
+   "w": 2,
    "l": 3,
-   "pf": 194,
-   "pa": 240,
-   "pts": 5
+   "pf": 262,
+   "pa": 268,
+   "pts": 7
   },
   {
    "pos": 9,
@@ -105,12 +105,12 @@
   {
    "pos": 11,
    "team": "KK Čubura 2",
-   "p": 4,
+   "p": 5,
    "w": 0,
-   "l": 4,
-   "pf": 75,
-   "pa": 308,
-   "pts": 4
+   "l": 5,
+   "pf": 103,
+   "pa": 376,
+   "pts": 5
   }
  ],
  "rounds": [
